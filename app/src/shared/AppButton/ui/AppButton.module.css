@@ -1,0 +1,55 @@
+.AppButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 9px;
+    box-shadow: none;
+    background-color: #242429;
+    color: #c6c6cc;
+    font-family: Inter, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background-color 120ms ease,
+        color 120ms ease;
+}
+
+.AppButton_primary {
+    padding: 0 16px;
+    background-color: #ffb237;
+    color: #1a1a1e;
+    font-weight: 700;
+}
+
+.AppButton:hover:not(:disabled) {
+    background-color: #1a1a1e;
+}
+
+.AppButton_primary:hover:not(:disabled) {
+    color: #ffb237;
+}
+
+.AppButton:active:not(:disabled) {
+    background-color: #0c0c0e;
+}
+
+.AppButton_primary:active:not(:disabled) {
+    color: #ffb237;
+}
+
+.AppButton:disabled {
+    background-color: #242429;
+    color: #9a9aa2;
+    cursor: not-allowed;
+}
+
+.AppButton_primary:disabled {
+    background-color: #242429;
+    color: #9a9aa2;
+}

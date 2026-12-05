@@ -1,0 +1,13 @@
+.AppCard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    box-sizing: border-box;
+    width: fit-content;
+    height: auto;
+    padding: 16px;
+    border: 1px solid #2a2a2f;
+    border-radius: 16px;
+    background-color: #17171b;
+}
